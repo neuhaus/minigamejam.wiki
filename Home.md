@@ -9,3 +9,6 @@ https://www.npmjs.com/package/networked-aframe
 https://github.com/Srushtika/realtime-multiplayer-webvr-aframe
 
 [A Frame CLI zum erstellen von A Frame Projekten](https://www.npmjs.com/package/aframe-cli)
+
+# Networked A Frame
+https://www.npmjs.com/package/networked-aframe
